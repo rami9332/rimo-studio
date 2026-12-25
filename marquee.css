@@ -21,7 +21,7 @@
 
 .mq-card{
   display:flex;align-items:center;gap:.8rem;flex-shrink:0;
-  min-width:15.5rem;padding:.7rem 1.1rem .7rem .75rem;
+  min-width:11rem;padding:.6rem 1.3rem .6rem .6rem;
   border-radius:999px;border:1px solid var(--mq-line,rgba(0,0,0,.12));
   background:var(--mq-card,transparent);color:var(--mq-ink,inherit);
   text-decoration:none;transition:border-color .2s,transform .2s;
