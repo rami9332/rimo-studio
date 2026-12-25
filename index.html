@@ -2,128 +2,18 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rimo Studio</title>
-<meta name="claude:search" content="Website des Web- und App-Studios Rimo Studio aus Brandenburg. Zeigt Leistungen wie Websites, Fehlerbehebung, Apps und KI-Helfer, Beispielprojekte, Ablauf, Preise und ein Anfrageformular per WhatsApp. Weißer Grund mit kräftigen U-Bahn-Linien in Rot, Blau, Gelb und Grün, wie ein Liniennetzplan.">
-<meta name="description" content="Rimo Studio baut Websites, Apps und kleine KI-Helfer für Läden, Vereine und Gründer in Berlin und Brandenburg und hilft schnell, wenn etwas nicht funktioniert.">
-<style>
-@font-face{font-family:Figtree;src:url(assets/fonts/figtree-latin.woff2) format('woff2');font-weight:300 900;font-display:swap}
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111,#f2f3f5);--soft:light-dark(#555,#a9afb8);--panel:light-dark(#f4f4f2,#171b22);--line:light-dark(#e3e3e0,#262c36);--red:#e6261f;--blue:#0a5cff;--amber:#ffb400;--green:#00a05a}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
-img,svg{max-width:100%}
-a{color:inherit}
-h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
-h1{font-size:clamp(36px,5.4vw,56px)}
-h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
-h3{font-size:21px;line-height:1.2}
-p{margin:0}
-.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin:0 auto}
-.lead{font-size:clamp(17px,1.6vw,20px);color:var(--soft);max-width:60ch}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Figtree,system-ui,sans-serif;text-decoration:none;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
-.btn.main{background:var(--red);border-color:var(--red);color:#fff}
-.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,nav a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px)}
-.logo{display:flex;align-items:center;text-decoration:none;color:inherit;font-size:22px;line-height:1;letter-spacing:-0.02em;white-space:nowrap}
-.wm b{font-weight:800}.wm i{display:inline-block;width:.5em;height:.5em;box-sizing:border-box;border:.12em solid #e6261f;border-radius:50%;margin:0 .02em}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-nav{display:flex;gap:6px;margin-left:auto;overflow-x:auto}
-nav a{flex:none;text-decoration:none;font-weight:600;padding:10px 12px;border-radius:999px;font-size:15px}
-nav a:hover{background:var(--panel)}
-@media(max-width:760px){nav a:not(.cta){display:none}}
-nav .cta{background:var(--ink);color:var(--bg)}
-
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1 span{display:block}
-.hero .lead{margin:20px 0 28px}
-.row{display:flex;flex-wrap:wrap;gap:12px}
-.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;color:var(--soft);font-size:15px}
-.facts b{color:var(--ink)}
-.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-.art text{font-family:Figtree,system-ui,sans-serif}
-
-.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
-@media(max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
-.card{background:var(--panel);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px}
-.card .ring{width:36px;height:36px;border-radius:50%;border:8px solid}
-.card p{color:var(--soft)}
-.card .price{margin-top:auto;padding-top:8px;font-weight:800;font-size:19px}
-
-.dark{background:#0e1116;color:#f2f3f5}
-.dark .lead,.dark .proj p{color:#a9afb8}
-.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
-@media(max-width:760px){.proj{grid-template-columns:minmax(0,1fr)}}
-.proj article{background:#171b22;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-.proj .shot{padding:24px 24px 0;display:flex;justify-content:center}
-.proj .txt{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.tags span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:#262c36;color:#dfe3e8}
-.proj a.more{font-weight:600;margin-top:6px}
-
-.steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
-.steps::before{content:"";position:absolute;left:12px;right:12px;top:16px;height:10px;border-radius:10px;background:linear-gradient(90deg,var(--red) 0 25%,var(--blue) 25% 50%,var(--amber) 50% 75%,var(--green) 75%)}
-.steps li{position:relative;padding:52px 16px 0 0}
-.steps li::before{content:"";position:absolute;top:4px;left:0;width:34px;height:34px;border-radius:50%;background:var(--bg);border:8px solid var(--c)}
-.steps b{display:block;font-size:20px;margin-bottom:4px}
-.steps span{color:var(--soft)}
-@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr);gap:26px}.steps::before{left:12px;right:auto;top:12px;bottom:12px;width:10px;height:auto;background:linear-gradient(180deg,var(--red) 0 25%,var(--blue) 25% 50%,var(--amber) 50% 75%,var(--green) 75%)}.steps li{padding:0 0 0 54px}}
-
-.prices{width:100%;border-collapse:collapse;margin-top:28px;font-size:17px}
-.prices td{padding:18px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-.prices td:first-child{font-weight:800;width:34%}
-.prices td:last-child{text-align:right;font-weight:800;white-space:nowrap}
-.prices small{display:block;color:var(--soft);font-size:15px;font-weight:400}
-@media(max-width:600px){.prices tr{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:14px 0;border-bottom:1px solid var(--line)}.prices td{border:0;padding:2px 0;width:auto!important}.prices td:nth-child(2){grid-column:1/-1;grid-row:2}}
-.note{color:var(--soft);font-size:14px;margin-top:14px}
-
-.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;align-items:center}
-@media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
-.about .lead{margin-top:12px}
-.me{margin:0;position:relative;max-width:420px}.me img{display:block;width:100%;height:auto;border-radius:24px;position:relative}.me::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:24px;border:10px solid var(--red)}
-
-.contact{background:var(--red);color:#fff}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px}
-@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
-.contact .lead{color:#ffe3e1;margin-top:12px}
-form{background:#fff;color:#111;border-radius:22px;padding:24px;display:grid;gap:14px}
-label{font-weight:600;font-size:15px;display:grid;gap:6px}
-input,textarea,select{font:16px Figtree,system-ui,sans-serif;padding:12px 14px;border:2px solid #d9d9d6;border-radius:12px;background:#fff;color:#111;width:100%}
-textarea{min-height:110px;resize:vertical}
-form .btn{justify-self:start;background:#111;border-color:#111;color:#fff}
-#msg{font-size:15px;color:#333;min-height:1.2em}
-
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;color:var(--soft);font-size:15px}
-footer a{text-decoration:none;font-weight:600}
-#intro{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;align-items:center;justify-content:center;overflow:hidden;cursor:pointer;animation:introOut .45s ease 2.9s forwards}
-#intro .w{font-size:clamp(52px,13vw,150px);line-height:1;letter-spacing:-0.02em;white-space:nowrap;font-weight:800;color:var(--ink);animation:iK 2.4s both}
-#intro .w>span{display:inline-block}
-#intro .r{animation:iR 2.4s both}
-#intro .o{width:.5em;height:.5em;box-sizing:border-box;border:.12em solid #e6261f;border-radius:50%;margin:0 .05em;animation:iO 2.4s both}
-#intro .s{animation:iS 2.4s both}
-#intro .gl,#intro .gr{overflow:hidden;vertical-align:bottom;max-width:3em}
-#intro .gl{animation:iL 2.4s both}#intro .gr{animation:iRt 2.4s both}
-#intro .sp{width:.22em;height:1em}
-@keyframes iR{0%{transform:scale(0);opacity:0}8%{transform:scale(1.3);opacity:1}11%{transform:scale(.9)}14%,100%{transform:scale(1);opacity:1}}
-@keyframes iO{0%,9%{transform:scale(0);opacity:0}17%{transform:scale(1.3);opacity:1}20%{transform:scale(.9)}23%,100%{transform:scale(1);opacity:1}}
-@keyframes iS{0%,19%{transform:scale(0);opacity:0}27%{transform:scale(1.3);opacity:1}30%{transform:scale(.9)}33%,100%{transform:scale(1);opacity:1}}
-@keyframes iL{0%,36%{max-width:0;opacity:0;transform:translateX(-40vw);animation-timing-function:cubic-bezier(.6,0,1,.5)}48%{max-width:3em;opacity:1;transform:translateX(10px)}54%{transform:translateX(-4px)}58%,100%{max-width:3em;opacity:1;transform:none}}
-@keyframes iRt{0%,36%{max-width:0;opacity:0;transform:translateX(40vw);animation-timing-function:cubic-bezier(.6,0,1,.5)}48%{max-width:3em;opacity:1;transform:translateX(-10px)}54%{transform:translateX(4px)}58%,100%{max-width:3em;opacity:1;transform:none}}
-@keyframes iK{0%,47%{transform:translate(0,0)}49%{transform:translate(-6px,4px)}51%{transform:translate(6px,-4px)}53%{transform:translate(-3px,2px)}55%,100%{transform:translate(0,0)}}
-@keyframes introOut{to{opacity:0;visibility:hidden}}
-@media(prefers-reduced-motion:reduce){#intro{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rimo Studio Rangsdorf &amp; Berlin – Websites, Apps &amp; KI-Helfer von Rami Elfdaly</title>
+<meta name="description" content="Websites, Apps und kleine KI-Helfer für Läden, Vereine und Gründer in Rangsdorf, Berlin und Brandenburg. Fester Preis vor dem Start – von Rami Elfdaly.">
+<link rel="canonical" href="https://rimo-studio.de/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Rami Elfdaly">
+<meta name="theme-color" content="#F6F5F0">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rimo-studio.de/">
-<meta property="og:title" content="Rimo Studio · Websites, Apps und KI-Helfer">
-<meta property="og:description" content="Websites, Apps und KI-Helfer für Läden, Vereine und Gründer in Berlin und Brandenburg. Fester Preis, kostenloses Erstgespräch.">
+<meta property="og:site_name" content="Rimo Studio">
+<meta property="og:title" content="Rimo Studio Rangsdorf &amp; Berlin – Websites, Apps &amp; KI-Helfer">
+<meta property="og:description" content="Websites, Apps und kleine KI-Helfer für Läden, Vereine und Gründer in Rangsdorf, Berlin und Brandenburg. Fester Preis vor dem Start – von Rami Elfdaly.">
 <meta property="og:image" content="https://rimo-studio.de/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,195 +21,376 @@ footer a{text-decoration:none;font-weight:600}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="assets/brand/profilbild-rot.png">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="marquee.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LocalBusiness",
+   "@id": "https://rimo-studio.de/#studio",
+   "name": "Rimo Studio",
+   "alternateName": "Rimo Studio Rangsdorf",
+   "description": "Websites, Apps und kleine KI-Helfer für Läden, Vereine und Gründer in Rangsdorf, Berlin und Brandenburg.",
+   "url": "https://rimo-studio.de/",
+   "image": "https://rimo-studio.de/assets/og.png",
+   "logo": "https://rimo-studio.de/assets/brand/profilbild-rot.png",
+   "email": "rami@rimo-studio.de",
+   "telephone": "+49 179 7918787",
+   "founder": {"@id": "https://rimo-studio.de/#rami"},
+   "address": {"@type": "PostalAddress", "streetAddress": "Am Stadtweg 52", "postalCode": "15834", "addressLocality": "Rangsdorf", "addressRegion": "Brandenburg", "addressCountry": "DE"},
+   "areaServed": [{"@type": "City", "name": "Berlin"}, {"@type": "State", "name": "Brandenburg"}],
+   "knowsAbout": ["Webdesign", "Website-Erstellung", "App-Entwicklung", "Web-Tools und Rechner", "KI-Assistenten"],
+   "priceRange": "€€"
+  },
+  {
+   "@type": "Person",
+   "@id": "https://rimo-studio.de/#rami",
+   "name": "Rami Elfdaly",
+   "alternateName": "Rami Mohamed Elfdaly",
+   "jobTitle": "Gründer und Entwickler",
+   "image": "https://rimo-studio.de/assets/rami.jpg",
+   "url": "https://rimo-studio.de/",
+   "address": {"@type": "PostalAddress", "addressLocality": "Rangsdorf", "addressRegion": "Brandenburg", "addressCountry": "DE"},
+   "sameAs": ["https://www.linkedin.com/in/rami-elfdaly-56775816a/", "https://rimo-studio.de/", "https://getaroundly.de/", "https://fehlteil.de/"]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://rimo-studio.de/#web",
+   "url": "https://rimo-studio.de/",
+   "name": "Rimo Studio",
+   "inLanguage": "de-DE",
+   "publisher": {"@id": "https://rimo-studio.de/#studio"}
+  }
+ ]
+}
+</script>
+<script src="app.js"></script>
 </head>
 <body>
 <div id="intro" aria-hidden="true"><div class="w"><span class="r">r</span><span class="gl">im</span><span class="o"></span><span class="gl sp"></span><span class="s">s</span><span class="gr">tudio</span></div></div>
-<script>{const i=document.getElementById('intro');try{if(sessionStorage.getItem('rimoIntro'))i.remove();else sessionStorage.setItem('rimoIntro','1')}catch(e){}i.addEventListener('click',()=>i.remove());i.addEventListener('animationend',e=>{if(e.target===i)i.remove()})}</script>
-<header><div class="wrap">
-  <a class="logo" href="#top" aria-label="Rimo Studio, zum Seitenanfang"><span class="wm"><b>rim</b><i aria-hidden="true"></i><span class="sr">o</span> studio</span></a>
-  <nav aria-label="Hauptmenü">
-    <a href="#leistungen">Leistungen</a><a href="#projekte">Projekte</a><a href="#ablauf">Ablauf</a><a href="#preise">Preise</a><a class="cta" href="#kontakt">Anfrage</a>
-  </nav>
-</div></header>
+<a class="skip" href="#main">Zum Inhalt springen</a>
 
-<main id="top">
-<section class="band hero"><div class="wrap">
-  <div>
-    <h1><span>Websites und Apps,</span><span>die einfach funktionieren.</span></h1>
-    <p class="lead">Rimo Studio baut Websites, Apps und kleine KI-Helfer für Läden, Vereine und Gründer in Berlin und Brandenburg. Und hilft schnell, wenn etwas nicht mehr läuft.</p>
-    <div class="row"><a class="btn main" href="#kontakt">Kostenloses Erstgespräch</a><a class="btn" href="#projekte">Projekte ansehen</a></div>
-    <div class="facts">
-      <span><i class="dot" style="background:var(--red)"></i><b>Eine eigene App</b> live im App Store</span>
-      <span><i class="dot" style="background:var(--green)"></i><b>Fester Preis</b> vor dem Start</span>
+<header class="top" id="top">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="Rimo Studio, zum Seitenanfang"><span class="wm"><b>rim</b><i aria-hidden="true"></i><span class="sr">o</span> studio</span></a>
+    <nav class="links" aria-label="Hauptnavigation">
+      <a href="#projekte">Projekte</a>
+      <a href="#preise">Preise</a>
+    </nav>
+    <a class="pill pill-petrol pill-sm" href="#anfrage">Erstgespräch</a>
+    <button class="menu-btn" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="drawer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Menü">
+    <div class="drawer-head">
+      <span class="wm"><b>rim</b><i aria-hidden="true"></i><span class="sr">o</span> studio</span>
+      <button class="close-btn" type="button" aria-label="Menü schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <nav aria-label="Mobile Navigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#projekte">Projekte</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#preise">Preise</a>
+      <a href="#anfrage">Anfrage</a>
+    </nav>
+    <a class="pill pill-petrol" href="#anfrage">Kostenloses Erstgespräch</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="sec s-paper hero" style="--next:#F6F5F0" aria-labelledby="h-hero">
+  <div class="inner split">
+    <figure class="motif hero-mark" aria-hidden="true">
+      <svg viewBox="0 0 240 240">
+        <circle cx="120" cy="120" r="104" class="hm-bg"/>
+        <text x="62" y="146" class="hm-letter">r</text>
+        <circle cx="120" cy="131" r="21" class="hm-ring"/>
+        <text x="146" y="146" class="hm-letter">s</text>
+        <path d="M40 196c30 16 130 16 160 0" class="hm-wave"/>
+      </svg>
+    </figure>
+    <div class="copy">
+      <p class="eyebrow">Rimo Studio · Rangsdorf bei Berlin</p>
+      <h1 class="display" id="h-hero">Websites und Apps, die einfach funktionieren.</h1>
+      <p class="lead">Ich bin Rami Elfdaly und baue Websites, Apps und kleine KI-Helfer für Läden, Vereine und Gründer in Berlin und Brandenburg. Und ich helfe schnell, wenn etwas nicht mehr läuft.</p>
+      <div class="actions">
+        <a class="pill pill-petrol" href="#anfrage">Kostenloses Erstgespräch</a>
+        <a class="pill pill-ghost" href="#projekte">Projekte ansehen</a>
+      </div>
+      <ul class="facts">
+        <li><b>Eigene App</b> live im App Store</li>
+        <li><b>Fester Preis</b> vor dem Start</li>
+        <li><b>Ein Ansprechpartner</b> von Anfang bis Ende</li>
+      </ul>
     </div>
   </div>
-  <svg class="art" viewBox="0 0 620 460" role="img" aria-label="Browserfenster und Smartphone, verbunden durch eine Linie mit den Stationen Idee, Design, Code und Live">
-    <defs>
-      <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a5cff"/><stop offset="1" stop-color="#2f7bff"/></linearGradient>
-      <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2230"/><stop offset="1" stop-color="#0e1116"/></linearGradient>
-    </defs>
-    <path d="M30 400 H190 L250 340 H420 L480 400 H600" fill="none" stroke="#e6261f" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="36" y="44" width="420" height="286" rx="18" fill="#0e1116" opacity=".12" transform="translate(10 12)"/>
-    <rect x="36" y="44" width="420" height="286" rx="18" fill="#ffffff" stroke="#111" stroke-width="3"/>
-    <path d="M36 62 a18 18 0 0 1 18-18 h384 a18 18 0 0 1 18 18 v22 H36z" fill="#f0f0ed" stroke="#111" stroke-width="3"/>
-    <circle cx="60" cy="64" r="6" fill="#e6261f"/><circle cx="80" cy="64" r="6" fill="#ffb400"/><circle cx="100" cy="64" r="6" fill="#00a05a"/>
-    <rect x="130" y="56" width="200" height="16" rx="8" fill="#fff" stroke="#d6d6d2" stroke-width="2"/>
-    <rect x="60" y="104" width="372" height="96" rx="12" fill="url(#g1)"/>
-    <rect x="80" y="124" width="170" height="16" rx="8" fill="#fff"/>
-    <rect x="80" y="150" width="120" height="10" rx="5" fill="#cfe0ff"/>
-    <rect x="80" y="170" width="84" height="18" rx="9" fill="#ffb400"/>
-    <circle cx="370" cy="152" r="34" fill="#ffffff" opacity=".18"/><circle cx="370" cy="152" r="18" fill="#ffffff" opacity=".35"/>
-    <rect x="60" y="218" width="116" height="90" rx="10" fill="#f4f4f2"/><rect x="72" y="232" width="60" height="10" rx="5" fill="#111"/><rect x="72" y="252" width="88" height="8" rx="4" fill="#bdbdb8"/><rect x="72" y="266" width="70" height="8" rx="4" fill="#bdbdb8"/>
-    <rect x="188" y="218" width="116" height="90" rx="10" fill="#f4f4f2"/><rect x="200" y="232" width="60" height="10" rx="5" fill="#111"/><rect x="200" y="252" width="88" height="8" rx="4" fill="#bdbdb8"/><rect x="200" y="266" width="70" height="8" rx="4" fill="#bdbdb8"/>
-    <rect x="316" y="218" width="116" height="90" rx="10" fill="#f4f4f2"/><rect x="328" y="232" width="60" height="10" rx="5" fill="#111"/><rect x="328" y="252" width="88" height="8" rx="4" fill="#bdbdb8"/><rect x="328" y="266" width="70" height="8" rx="4" fill="#bdbdb8"/>
-    <rect x="420" y="96" width="160" height="300" rx="28" fill="#0e1116" opacity=".14" transform="translate(10 12)"/>
-    <rect x="420" y="96" width="160" height="300" rx="28" fill="url(#g2)" stroke="#111" stroke-width="3"/>
-    <rect x="432" y="110" width="136" height="272" rx="18" fill="#171b22"/>
-    <rect x="474" y="116" width="52" height="12" rx="6" fill="#0e1116"/>
-    <rect x="446" y="146" width="108" height="64" rx="12" fill="#e6261f"/>
-    <rect x="456" y="160" width="62" height="10" rx="5" fill="#fff"/><rect x="456" y="178" width="42" height="8" rx="4" fill="#ffd0cd"/>
-    <rect x="446" y="222" width="108" height="40" rx="10" fill="#262c36"/><circle cx="466" cy="242" r="9" fill="#00a05a"/><rect x="482" y="236" width="56" height="10" rx="5" fill="#a9afb8"/>
-    <rect x="446" y="272" width="108" height="40" rx="10" fill="#262c36"/><circle cx="466" cy="292" r="9" fill="#ffb400"/><rect x="482" y="286" width="56" height="10" rx="5" fill="#a9afb8"/>
-    <rect x="460" y="336" width="80" height="26" rx="13" fill="#0a5cff"/>
-    <g font-weight="800" font-size="22" fill="currentColor">
-      <circle cx="60" cy="400" r="15" fill="#fff" stroke="#111" stroke-width="7"/><text x="60" y="448" text-anchor="middle">Idee</text>
-      <circle cx="250" cy="340" r="15" fill="#fff" stroke="#111" stroke-width="7"/><text x="300" y="384" text-anchor="middle">Design</text>
-      <circle cx="420" cy="340" r="15" fill="#fff" stroke="#111" stroke-width="7"/><text x="372" y="384" text-anchor="middle">Code</text>
-      <circle cx="580" cy="400" r="15" fill="#fff" stroke="#111" stroke-width="7"/><text x="568" y="448" text-anchor="middle">Live</text>
-    </g>
-  </svg>
-</div></section>
+</section>
 
-<section class="band" id="leistungen" style="border-top:1px solid var(--line)"><div class="wrap">
-  <h2>Was ich für dich baue</h2>
-  <p class="lead">Ein Ansprechpartner von der Idee bis zur fertigen Seite. Ohne Agentur-Overhead, ohne Fachchinesisch.</p>
-  <div class="svc" id="svc"></div>
-</div></section>
+<!-- KAPITEL 1 -->
+<section class="sec s-paper chapter" id="projekte" style="--next:#0F172A" aria-labelledby="k1">
+  <div class="inner split">
+    <figure class="motif device">
+      <div class="phone"><img src="assets/aroundly-radar.jpg" width="600" height="1235" alt="Startbildschirm der App Aroundly: „Sieh, wer gerade offen ist“ mit Radar-Symbol" loading="lazy" decoding="async"></div>
+      <figcaption class="cap">Aroundly · iOS-App</figcaption>
+    </figure>
+    <div class="copy">
+      <p class="eyebrow">Projekt 1 / 4 · Aroundly</p>
+      <h2 class="display" id="k1">Einfach fertig.</h2>
+      <p class="lead">Aroundly habe ich allein gebaut, von der ersten Skizze bis in den App Store. Genau so arbeite ich auch für dich: Wir sprechen kurz, du bekommst einen festen Preis, und am Ende steht etwas, das läuft.</p>
+      <p class="note">Eigene App live im App Store · Fester Preis vor dem Start</p>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26C300 54 560 54 820 30S1220 4 1440 28V64H0z"/></svg>
+</section>
 
-<section class="band dark" id="projekte"><div class="wrap">
-  <h2>Projekte</h2>
-  <p class="lead">Zwei Beispiele, die zeigen, wie ich arbeite.</p>
-  <div class="proj">
-    <article>
-      <div class="shot"><svg viewBox="0 0 300 220" width="300" role="img" aria-label="App-Bildschirm von Aroundly">
-        <rect x="80" y="10" width="140" height="230" rx="24" fill="#0e1116" stroke="#3a414d" stroke-width="3"/>
-        <rect x="96" y="34" width="108" height="56" rx="12" fill="#e6261f"/><rect x="106" y="48" width="64" height="10" rx="5" fill="#fff"/><rect x="106" y="66" width="44" height="8" rx="4" fill="#ffd0cd"/>
-        <rect x="96" y="100" width="108" height="36" rx="10" fill="#262c36"/><circle cx="114" cy="118" r="9" fill="#00a05a"/><rect x="130" y="113" width="60" height="10" rx="5" fill="#a9afb8"/>
-        <rect x="96" y="144" width="108" height="36" rx="10" fill="#262c36"/><circle cx="114" cy="162" r="9" fill="#ffb400"/><rect x="130" y="157" width="60" height="10" rx="5" fill="#a9afb8"/>
-        <rect x="112" y="192" width="76" height="22" rx="11" fill="#0a5cff"/>
-      </svg></div>
-      <div class="txt">
-        <h3>Aroundly · iOS-App</h3>
-        <p>Eine App für spontane Treffen im echten Leben: Man teilt einen Moment, und Kontakt entsteht nur, wenn beide Ja sagen. Ohne Live-Standort. Komplett selbst gebaut, live im App Store.</p>
-        <div class="tags"><span>React Native</span><span>Supabase</span><span>Datenschutz</span><span>Website</span></div>
-        <a class="more" href="https://getaroundly.de" target="_blank" rel="noopener">getaroundly.de ansehen</a>
+<!-- KAPITEL 2 -->
+<section class="sec s-night chapter flip" style="--next:#0F766E" aria-labelledby="k2">
+  <div class="inner split">
+    <figure class="motif device">
+      <div class="phone"><img src="assets/aroundly-einladen.jpg" width="600" height="1235" alt="Aroundly-Bildschirm „So wird dein Netzwerk lebendig“ mit drei Schritten und dem Button „Freunde einladen“" loading="lazy" decoding="async"></div>
+      <figcaption class="cap">Freunde einladen · Aroundly</figcaption>
+    </figure>
+    <div class="copy">
+      <p class="eyebrow">Projekt 2 / 4 · Technik</p>
+      <h2 class="display" id="k2">Apps mit Substanz.</h2>
+      <p class="lead">Hinter einer schönen Oberfläche steckt bei Aroundly eine echte Datenbank mit Anmeldung, Einladungen und Chat. Daten werden nur geteilt, wenn die Nutzer es wollen. So baue ich auch deine App: solide gebaut, nicht nur eine schöne Fassade.</p>
+      <ul class="badges" aria-label="Technik">
+        <li>React Native</li>
+        <li>Supabase</li>
+        <li>Datenschutz</li>
+      </ul>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C260 4 520 4 760 28s460 34 680 6V64H0z"/></svg>
+</section>
+
+<!-- KAPITEL 3 -->
+<section class="sec s-petrol chapter" style="--next:#EAECEF" aria-labelledby="k3">
+  <div class="inner split">
+    <figure class="motif device">
+      <div class="phone"><img src="assets/goldrechner.jpg" width="600" height="1235" alt="Goldwert-Rechner auf dem Handy: 12,5 Gramm 14 Karat ergeben einen geschätzten Ankaufspreis von 790 Euro, darunter der Button „Termin für die Bewertung buchen“" loading="lazy" decoding="async"></div>
+      <figcaption class="cap">Goldwert-Rechner · Demo</figcaption>
+    </figure>
+    <div class="copy">
+      <p class="eyebrow">Projekt 3 / 4 · Demo</p>
+      <h2 class="display" id="k3">Tools, die Anfragen bringen.</h2>
+      <p class="lead">Ein Goldwert-Rechner für Juweliere und Ankäufe: Kunden geben Karat und Gewicht ein, sehen sofort einen Schätzpreis und buchen direkt einen Termin. Goldkurs und Ankaufsquote stellt der Laden selbst ein.</p>
+      <p class="note">Demo-Projekt mit Beispielkurs. Name, Logo und Kurs passe ich für deinen Laden an.</p>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24C320 52 600 50 860 28s400-22 580 2V64H0z"/></svg>
+</section>
+
+<!-- KAPITEL 4 -->
+<section class="sec s-stone chapter flip" style="--next:#F6F5F0" aria-labelledby="k4">
+  <div class="inner split">
+    <figure class="motif device">
+      <svg class="case" viewBox="0 0 240 300" role="img" aria-label="Skizze der Website fehlteil.de: Überschrift „Teil fehlt?“, ein Foto vom Möbelteil wird zur Maßzeichnung, darunter drei Ratgeber-Seiten">
+        <rect x="6" y="6" width="228" height="288" rx="18" class="c-frame"/>
+        <rect x="6" y="6" width="228" height="34" rx="18" class="c-bar"/>
+        <rect x="6" y="24" width="228" height="16" class="c-bar"/>
+        <circle cx="26" cy="23" r="4" class="c-dot"/><circle cx="40" cy="23" r="4" class="c-dot"/><circle cx="54" cy="23" r="4" class="c-dot"/>
+        <rect x="72" y="15" width="140" height="16" rx="8" class="c-url"/><text x="142" y="27" text-anchor="middle" class="c-urltext">fehlteil.de</text>
+        <g transform="translate(24 56)">
+          <rect x="0" y="0" width="9" height="9" class="c-ink"/><rect x="11" y="0" width="9" height="9" class="c-ink"/><rect x="0" y="11" width="9" height="9" class="c-ink"/><rect x="11.8" y="11.8" width="7.4" height="7.4" class="c-miss"/>
+          <text x="28" y="15" class="c-name">Fehlteil</text>
+        </g>
+        <text x="24" y="104" class="c-h">Teil fehlt?</text>
+        <text x="24" y="124" class="c-h">Wir besorgen es.</text>
+        <g transform="translate(24 142)">
+          <rect x="0" y="0" width="70" height="56" rx="8" class="c-photo"/>
+          <path d="M14 40l14-16 10 10 8-6 12 12" class="c-photoline"/><circle cx="52" cy="16" r="5" class="c-photoline"/>
+          <text x="35" y="70" text-anchor="middle" class="c-small">Foto</text>
+          <path d="M80 28h22" class="c-arrow"/><path d="M98 23l6 5-6 5" class="c-arrow"/>
+          <g transform="translate(112 10)">
+            <rect x="0" y="8" width="12" height="20" class="c-ink2"/><path d="M12 12h60v12H12" class="c-ink2"/>
+            <path d="M0 40h72" class="c-dim"/><path d="M0 40l5-2v4zM72 40l-5-2v4z" class="c-dimfill"/>
+            <text x="36" y="60" text-anchor="middle" class="c-small">M6 × 40</text>
+          </g>
+        </g>
+        <g transform="translate(24 226)">
+          <text x="0" y="0" class="c-small c-strong">Ratgeber</text>
+          <rect x="0" y="10" width="192" height="12" rx="6" class="c-line"/>
+          <rect x="0" y="28" width="160" height="12" rx="6" class="c-line"/>
+          <rect x="0" y="46" width="176" height="12" rx="6" class="c-line"/>
+        </g>
+      </svg>
+      <figcaption class="cap">fehlteil.de · Nischen-Shop</figcaption>
+    </figure>
+    <div class="copy">
+      <p class="eyebrow">Projekt 4 / 4 · Fallbeispiel</p>
+      <h2 class="display" id="k4">Auch für kleine Nägel.</h2>
+      <p class="lead">Fehlteil.de ist mein eigener kleiner Shop für fehlende Möbelteile: Kunden schicken ein Foto, das Teil wird bestimmt und verschickt. Dazu kommen Ratgeber-Seiten, die bei Google gefunden werden. Kein Projekt ist zu klein, wenn es ein echtes Problem löst.</p>
+      <p class="note"><a href="https://fehlteil.de" target="_blank" rel="noopener">fehlteil.de ansehen</a></p>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 32C280 6 540 8 780 30s440 28 660 2V64H0z"/></svg>
+</section>
+
+<!-- LEISTUNGEN -->
+<section class="sec s-paper" id="leistungen" style="--next:#0F172A" aria-labelledby="h-leist">
+  <div class="inner">
+    <p class="eyebrow">Leistungen</p>
+    <h2 class="display" id="h-leist">Was ich für dich baue</h2>
+    <p class="lead">Ein Ansprechpartner von der Idee bis zur fertigen Seite. Direkt mit mir, ohne Zwischenstellen und ohne Fachchinesisch.</p>
+    <ul class="cards">
+      <li class="card">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="6" width="26" height="20" rx="3"/><path d="M3 12h26"/><circle cx="7.5" cy="9" r=".8"/><circle cx="10.5" cy="9" r=".8"/></svg>
+        <h3>Neue Website</h3>
+        <p>Eine klare Seite für deinen Laden, Verein oder dein Projekt. Gut auf dem Handy, schnell und bei Google auffindbar.</p>
+      </li>
+      <li class="card">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M20 4a7 7 0 0 0-6.6 9.3L4.5 22.2a2.5 2.5 0 0 0 3.5 3.5l8.9-8.9A7 7 0 0 0 26 10l-4.2 4.2-3.5-.5-.5-3.5L22 6a7 7 0 0 0-2-2z"/></svg>
+        <h3>Etwas funktioniert nicht</h3>
+        <p>Deine Seite ist kaputt, langsam oder zeigt etwas Falsches an? Ich finde den Fehler und repariere ihn.</p>
+      </li>
+      <li class="card">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="3" width="14" height="26" rx="3"/><path d="M14 25h4"/></svg>
+        <h3>App oder MVP</h3>
+        <p>Von der Idee zu einer ersten, einfachen Version zum Testen (MVP), auf Wunsch bis in den App Store.</p>
+      </li>
+      <li class="card">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 8a3 3 0 0 1 3-3h16a3 3 0 0 1 3 3v11a3 3 0 0 1-3 3H13l-6 5v-5H8a3 3 0 0 1-3-3z"/><path d="M11 13.5h.01M16 13.5h.01M21 13.5h.01"/></svg>
+        <h3>KI-Helfer</h3>
+        <p>Kleine Assistenten, die Anfragen beantworten, Termine vorbereiten oder Bewertungen einsammeln.</p>
+      </li>
+    </ul>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 28C300 52 560 52 800 30s420-26 640-2V64H0z"/></svg>
+</section>
+
+<!-- ABLAUF -->
+<section class="sec s-night" id="ablauf" style="--next:#F6F5F0" aria-labelledby="h-ablauf">
+  <div class="inner">
+    <p class="eyebrow">Ablauf</p>
+    <h2 class="display" id="h-ablauf">So läuft es ab</h2>
+    <p class="lead">Vier Stationen. Du weißt vorher, was es kostet: als Festpreis oder, bei kleinen Reparaturen, als Stundensatz mit Schätzung.</p>
+    <ol class="steps">
+      <li><span class="num" aria-hidden="true">1</span><div><h3>Kostenloses Erstgespräch</h3><p>15 Minuten am Telefon, per WhatsApp oder auf einen Kaffee in Rangsdorf oder Berlin. Was brauchst du, und was darf es kosten?</p></div></li>
+      <li><span class="num" aria-hidden="true">2</span><div><h3>Fester Preis</h3><p>Du bekommst ein schriftliches Angebot mit festem Preis, bei Reparaturen eine Schätzung. Erst wenn du zusagst, geht es los.</p></div></li>
+      <li><span class="num" aria-hidden="true">3</span><div><h3>Entwurf und Bauen</h3><p>Bei Websites siehst du meist innerhalb einer Woche nach deiner Zusage einen ersten Entwurf. Danach baue ich, und du sagst zwischendurch, was du ändern möchtest.</p></div></li>
+      <li><span class="num" aria-hidden="true">4</span><div><h3>Online gehen</h3><p>Deine Seite oder App geht online. Auf Wunsch kümmere ich mich auch danach um Updates und kleine Änderungen.</p></div></li>
+    </ol>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C240 8 500 6 760 28s460 30 680 4V64H0z"/></svg>
+</section>
+
+<!-- PAKETE & PREISE -->
+<section class="sec s-paper" id="preise" style="--next:#EAECEF" aria-labelledby="h-preise">
+  <div class="inner">
+    <p class="eyebrow">Richtwerte</p>
+    <h2 class="display" id="h-preise">Pakete &amp; Preise</h2>
+    <p class="lead">Damit du weißt, woran du bist. Den genauen Festpreis bekommst du nach dem Erstgespräch schriftlich, bevor ich anfange.</p>
+    <ul class="prices">
+      <li class="price-card">
+        <h3>Website-Start</h3>
+        <p>Eine klare Seite mit allem Wichtigen: Angebot, Öffnungszeiten, Kontakt, Karte. Gut auf dem Handy und bei Google auffindbar.</p>
+        <p class="amount"><span>ab</span> <b data-preis="website-start">400 €</b></p>
+        <a class="pill pill-ghost pill-sm pkg" href="#anfrage" data-topic="Neue Website">Website-Start anfragen</a>
+      </li>
+      <li class="price-card">
+        <h3>Web-Tool / Rechner</h3>
+        <p>Ein Rechner, eine Terminbuchung oder ein Formular, das Anfragen bringt. Zum Beispiel wie der Goldwert-Rechner.</p>
+        <p class="amount"><span>ab</span> <b data-preis="web-tool">800 €</b></p>
+        <a class="pill pill-ghost pill-sm pkg" href="#anfrage" data-topic="Web-Tool / Rechner">Web-Tool anfragen</a>
+      </li>
+      <li class="price-card">
+        <h3>App / MVP oder KI-Helfer</h3>
+        <p>Eine erste Version deiner App zum Testen oder ein kleiner Assistent für Anfragen und Termine. Je nach Umfang.</p>
+        <p class="amount"><b data-preis="app">Festpreis nach Gespräch</b></p>
+        <a class="pill pill-ghost pill-sm pkg" href="#anfrage" data-topic="App oder MVP">App oder KI-Helfer anfragen</a>
+      </li>
+      <li class="price-card">
+        <h3>Schnelle Hilfe / Fix</h3>
+        <p>Etwas ist kaputt, langsam oder falsch? Ich schaue es mir an und sage dir vorher, wie lange es ungefähr dauert.</p>
+        <p class="amount"><b data-preis="fix">50 €</b> <span>pro Stunde</span></p>
+        <a class="pill pill-ghost pill-sm pkg" href="#anfrage" data-topic="Etwas funktioniert nicht">Hilfe anfragen</a>
+      </li>
+    </ul>
+    <p class="fine">Betreuung nach dem Start (Updates, kleine Änderungen, Seite bleibt erreichbar): ab 25 € im Monat, monatlich kündbar. Alle Preise sind Richtwerte und kein Angebot. Verbindlich ist nur der schriftliche Preis nach dem Erstgespräch. <span data-mwst>[MWST_HINWEIS]</span></p>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26C300 50 580 52 840 30s420-24 600 0V64H0z"/></svg>
+</section>
+
+<!-- ÜBER MICH + ANFRAGE -->
+<section class="sec s-stone" id="ueber-mich" style="--next:#0F172A" aria-labelledby="h-about">
+  <div class="inner">
+    <div class="about">
+      <figure class="me"><img src="assets/rami.jpg" width="511" height="640" alt="Rami Elfdaly, Inhaber von Rimo Studio, im braunen Sakko bei einem Gründer-Event" loading="lazy" decoding="async"></figure>
+      <div>
+        <p class="eyebrow">Über mich</p>
+        <h2 class="display" id="h-about">Hallo, ich bin Rami.</h2>
+        <p class="lead">Ich komme aus Rangsdorf bei Berlin und habe die App Aroundly allein gebaut, vom Design über die Datenbank bis in den App Store. Diese Erfahrung bringe ich in deine Website oder App ein: verständlich, zuverlässig und zu einem Preis, den du vorher kennst.</p>
       </div>
-    </article>
-    <article>
-      <div class="shot"><svg viewBox="0 0 300 220" width="300" role="img" aria-label="Goldwert-Rechner mit Goldbarren und Preisfeld">
-        <rect x="20" y="16" width="260" height="190" rx="16" fill="#fff"/>
-        <rect x="36" y="34" width="110" height="12" rx="6" fill="#111"/>
-        <rect x="36" y="60" width="104" height="34" rx="8" fill="#f4f4f2" stroke="#d9d9d6" stroke-width="2"/><text x="48" y="83" font-size="16" font-weight="800" fill="#111" font-family="Figtree,sans-serif">585</text>
-        <rect x="36" y="104" width="104" height="34" rx="8" fill="#f4f4f2" stroke="#d9d9d6" stroke-width="2"/><text x="48" y="127" font-size="16" font-weight="800" fill="#111" font-family="Figtree,sans-serif">12 g</text>
-        <path d="M168 130 L186 84 H252 L270 130 Z" fill="#ffb400" stroke="#b37e00" stroke-width="3" stroke-linejoin="round"/><path d="M186 84 H252 L246 98 H192 Z" fill="#ffd45c"/>
-        <rect x="36" y="152" width="234" height="38" rx="10" fill="#e6261f"/><text x="52" y="177" font-size="16" font-weight="800" fill="#fff" font-family="Figtree,sans-serif">Termin buchen</text>
-      </svg></div>
-      <div class="txt">
-        <h3>Goldwert-Rechner · Web-Tool</h3>
-        <p>Demo für Goldankäufe und Juweliere: Kunden wählen Karat und Gewicht, sehen sofort einen Schätzpreis und buchen direkt einen Termin. Kurs und Ankaufsquote stellt der Laden selbst ein.</p>
-        <div class="tags"><span>Rechner</span><span>Terminbuchung</span><span>Mobil zuerst</span></div>
+    </div>
+
+    <div class="contact" id="anfrage">
+      <div>
+        <h2 class="display sub" id="h-anfrage">Erzähl mir von deinem Projekt</h2>
+        <p class="lead">Kurz beschreiben, abschicken, fertig. Ich melde mich meist innerhalb eines Werktags mit einer ehrlichen Einschätzung.</p>
       </div>
-    </article>
+      <form id="form" class="form" action="https://wa.me/491797918787" method="get" target="_blank" novalidate aria-labelledby="h-anfrage">
+        <label for="f-name">Dein Name <span class="req">(Pflicht)</span></label>
+        <input id="f-name" name="name" autocomplete="name" required aria-required="true" aria-describedby="msg">
+        <label for="f-type">Worum geht es?</label>
+        <select id="f-type" name="type">
+          <option>Neue Website</option>
+          <option>Etwas funktioniert nicht</option>
+          <option>Web-Tool / Rechner</option>
+          <option>App oder MVP</option>
+          <option>KI-Helfer</option>
+          <option>Etwas anderes</option>
+        </select>
+        <label for="f-text">Kurze Beschreibung</label>
+        <textarea id="f-text" name="text" rows="4" placeholder="Zum Beispiel: Ich habe ein Café in Zossen und brauche eine Seite mit Speisekarte und Öffnungszeiten."></textarea>
+        <button class="pill pill-petrol send" type="submit">Per WhatsApp senden</button>
+        <a class="mail-link" id="mail-link" href="mailto:rami@rimo-studio.de">Lieber per E-Mail an rami@rimo-studio.de</a>
+        <a class="mail-link tel-link" href="tel:+491797918787">Oder anrufen: 0179 7918787</a>
+        <p id="msg" class="msg" role="status" aria-live="polite"></p>
+        <p class="fine">Das Formular speichert nichts. Es öffnet WhatsApp oder dein E-Mail-Programm mit einer fertigen Nachricht. Mehr dazu im <a href="datenschutz.html">Datenschutz</a>.</p>
+      </form>
+    </div>
   </div>
-</div></section>
-
-<section class="band" id="ablauf"><div class="wrap">
-  <h2>So läuft es ab</h2>
-  <p class="lead">Vier Stationen. Du weißt bei jeder, was passiert und was es kostet.</p>
-  <ol class="steps" id="steps"></ol>
-</div></section>
-
-<section class="band" id="preise" style="background:var(--panel)"><div class="wrap">
-  <h2>Preise</h2>
-  <p class="lead">Fester Preis, bevor es losgeht. Keine versteckten Kosten.</p>
-  <div style="overflow-x:auto"><table class="prices"><tbody id="prices"></tbody></table></div>
-  <p class="note">Richtwerte. Den genauen Preis bekommst du nach dem kostenlosen Erstgespräch schriftlich.</p>
-</div></section>
-
-<section class="band about"><div class="wrap">
-  <figure class="me"><img src="assets/rami.jpg" width="511" height="640" alt="Rami, Gründer von Rimo Studio, im braunen Sakko bei einem Gründer-Event" loading="lazy"></figure>
-  <div>
-    <h2>Wer dahintersteht</h2>
-    <p class="lead">Ich bin Rami, Gründer der App Aroundly, aus Rangsdorf bei Berlin. Ich habe Aroundly allein gebaut, vom Design über die Datenbank bis in den App Store. Genau diese Erfahrung bringe ich in deine Website oder App ein: schnell, verständlich und so, dass sie wirklich funktioniert.</p>
-  </div>
-</div></section>
-
-<section class="band contact" id="kontakt"><div class="wrap">
-  <div>
-    <h2>Erzähl mir von deinem Projekt</h2>
-    <p class="lead">Kurz beschreiben, abschicken, fertig. Ich melde mich in der Regel innerhalb von 24 Stunden mit einer ehrlichen Einschätzung.</p>
-  </div>
-  <form id="form" novalidate>
-    <label for="f-name">Dein Name<input id="f-name" name="name" autocomplete="name" required></label>
-    <label for="f-type">Worum geht es?<select id="f-type" name="type"><option>Neue Website</option><option>Etwas funktioniert nicht</option><option>App oder MVP</option><option>KI-Helfer</option><option>Etwas anderes</option></select></label>
-    <label for="f-text">Kurze Beschreibung<textarea id="f-text" name="text" placeholder="Zum Beispiel: Ich habe ein Café in Zossen und brauche eine Seite mit Speisekarte und Öffnungszeiten."></textarea></label>
-    <button class="btn" id="f-send" type="submit">Per WhatsApp senden</button>
-    <p id="msg" role="status"></p>
-  </form>
-</div></section>
+  <svg class="wave" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C260 6 540 8 780 30s440 26 660 2V64H0z"/></svg>
+</section>
 </main>
 
-<footer class="band" style="padding-block:28px"><div class="wrap">
-  <a class="logo" href="#top" aria-label="Rimo Studio, zum Seitenanfang"><span class="wm"><b>rim</b><i aria-hidden="true"></i><span class="sr">o</span> studio</span></a>
-  <span>Websites, Apps und KI-Helfer aus Brandenburg</span><span>Inhaber: Rami Elfdaly · Rangsdorf</span>
-  <span style="margin-left:auto;display:flex;flex-wrap:wrap;gap:20px"><a href="mailto:rami@rimo-studio.de">rami@rimo-studio.de</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
-</div></footer>
-
-<script>
-{
-  const WHATSAPP = '491797918787';
-
-  const svc = [
-    ['var(--red)','Websites','Moderne Seite für deinen Laden, Verein oder dein Projekt. Schnell, gut auf dem Handy und bei Google auffindbar.','ab 400 €'],
-    ['var(--blue)','Fehler beheben','Deine Seite ist kaputt, langsam oder zeigt etwas Falsches an? Ich finde den Fehler und repariere ihn.','ab 50 € pro Stunde'],
-    ['var(--amber)','Apps & MVPs','Von der Idee zur ersten Version deiner App, bis in den App Store. Für Gründer, die starten wollen.','nach Absprache'],
-    ['var(--green)','KI-Helfer','Kleine Assistenten, die Anfragen beantworten, Termine vorbereiten oder Bewertungen einsammeln.','nach Absprache']
-  ];
-  document.getElementById('svc').innerHTML = svc.map(([c,t,d,p]) =>
-    `<div class="card"><div class="ring" style="border-color:${c}"></div><h3>${t}</h3><p>${d}</p><div class="price">${p}</div></div>`).join('');
-
-  const steps = [
-    ['var(--red)','Gespräch','15 Minuten, kostenlos. Was brauchst du, was soll es kosten?'],
-    ['var(--blue)','Entwurf','Du siehst innerhalb einer Woche, wie es aussehen wird.'],
-    ['var(--amber)','Bauen','Ich setze es um, du gibst zwischendurch Feedback.'],
-    ['var(--green)','Live & Betreuung','Deine Seite geht online. Auf Wunsch kümmere ich mich auch danach.']
-  ];
-  document.getElementById('steps').innerHTML = steps.map(([c,t,d]) =>
-    `<li style="--c:${c}"><b>${t}</b><span>${d}</span></li>`).join('');
-
-  const prices = [
-    ['Website','Eine Seite mit allem Wichtigen: Angebot, Öffnungszeiten, Kontakt, Karte','ab 400 €'],
-    ['Website mit Extras','Mehrere Seiten, Rechner, Terminbuchung oder Formulare','ab 800 €'],
-    ['Fehler beheben','Abrechnung nach Aufwand, vorher gibt es eine Schätzung','50 € / Std.'],
-    ['Betreuung','Updates, kleine Änderungen, Seite bleibt erreichbar','ab 25 € / Monat'],
-    ['App oder MVP','Je nach Umfang, mit festem Angebot nach dem Gespräch','nach Absprache']
-  ];
-  document.getElementById('prices').innerHTML = prices.map(([a,b,c]) =>
-    `<tr><td>${a}</td><td><small>${b}</small></td><td>${c}</td></tr>`).join('');
-
-  const form = document.getElementById('form');
-  const msg = document.getElementById('msg');
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const nameEl = document.getElementById('f-name');
-    const name = nameEl.value.trim();
-    if (!name) { msg.textContent = 'Bitte gib deinen Namen an.'; nameEl.focus(); return; }
-    const text = `Hallo Rimo Studio, ich bin ${name}.\nThema: ${document.getElementById('f-type').value}\n${document.getElementById('f-text').value.trim()}`;
-    if (!WHATSAPP) { msg.textContent = 'WhatsApp konnte nicht geöffnet werden.'; return; }
-    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
-    msg.textContent = 'WhatsApp öffnet sich mit deiner Nachricht.';
-  });
-}
-</script>
+<footer class="foot">
+  <div class="inner mq-wrap" role="region" aria-labelledby="mq-title">
+    <p class="mq-title" id="mq-title">Partner &amp; Projekte</p>
+    <div class="mq">
+      <ul class="mq-group">
+        <li><a class="mq-card" href="https://reaktor-wildau.de" target="_blank" rel="noopener"><span class="mq-logo"><img src="assets/partners/reaktor-wildau.jpg" width="745" height="360" alt="Logo von Reaktor.Wildau" decoding="async"></span><span class="mq-text"><span class="mq-name">Reaktor.Wildau</span><span class="mq-label">Kooperationspartner von Aroundly</span></span></a></li>
+        <li><a class="mq-card" href="https://vanecourt.network" target="_blank" rel="noopener"><span class="mq-logo"><img src="assets/partners/vanecourt.png" width="466" height="102" alt="Logo von Vanecourt" decoding="async"></span><span class="mq-text"><span class="mq-name">Vanecourt</span><span class="mq-label">Kooperationspartner von Aroundly</span></span></a></li>
+        <li><a class="mq-card" href="https://zovay-app.com/de/" target="_blank" rel="noopener"><span class="mq-logo fill"><img src="assets/partners/zovay.png" width="96" height="96" alt="App-Symbol von Zovay" decoding="async"></span><span class="mq-text"><span class="mq-name">Zovay</span><span class="mq-label">Kooperationspartner von Aroundly</span></span></a></li>
+        <li><a class="mq-card" href="https://getaroundly.de" target="_blank" rel="noopener"><span class="mq-logo fill"><img src="assets/partners/aroundly.png" width="96" height="96" alt="App-Symbol von Aroundly" decoding="async"></span><span class="mq-text"><span class="mq-name">Aroundly</span><span class="mq-label">Eigenes Projekt · Rami Elfdaly</span></span></a></li>
+        <li><a class="mq-card" href="https://fehlteil.de" target="_blank" rel="noopener"><span class="mq-logo"><svg viewBox="0 0 24 24" role="img" aria-label="Logo von Fehlteil"><rect x="2" y="2" width="9" height="9" fill="#161B22"/><rect x="13" y="2" width="9" height="9" fill="#161B22"/><rect x="2" y="13" width="9" height="9" fill="#161B22"/><rect x="13.8" y="13.8" width="7.4" height="7.4" fill="none" stroke="#C2410C" stroke-width="1.4" stroke-dasharray="2 1.5"/></svg></span><span class="mq-text"><span class="mq-name">Fehlteil</span><span class="mq-label">Eigenes Projekt · Rami Elfdaly</span></span></a></li>
+      </ul>
+      <ul class="mq-group" aria-hidden="true">
+        <li><a class="mq-card" href="https://reaktor-wildau.de" target="_blank" rel="noopener" tabindex="-1"><span class="mq-logo"><img src="assets/partners/reaktor-wildau.jpg" width="745" height="360" alt="" decoding="async"></span><span class="mq-text"><span class="mq-name">Reaktor.Wildau</span><span class="mq-label">Kooperationspartner von Aroundly</span></span></a></li>
+        <li><a class="mq-card" href="https://vanecourt.network" target="_blank" rel="noopener" tabindex="-1"><span class="mq-logo"><img src="assets/partners/vanecourt.png" width="466" height="102" alt="" decoding="async"></span><span class="mq-text"><span class="mq-name">Vanecourt</span><span class="mq-label">Kooperationspartner von Aroundly</span></span></a></li>
+        <li><a class="mq-card" href="https://zovay-app.com/de/" target="_blank" rel="noopener" tabindex="-1"><span class="mq-logo fill"><img src="assets/partners/zovay.png" width="96" height="96" alt="" decoding="async"></span><span class="mq-text"><span class="mq-name">Zovay</span><span class="mq-label">Kooperationspartner von Aroundly</span></span></a></li>
+        <li><a class="mq-card" href="https://getaroundly.de" target="_blank" rel="noopener" tabindex="-1"><span class="mq-logo fill"><img src="assets/partners/aroundly.png" width="96" height="96" alt="" decoding="async"></span><span class="mq-text"><span class="mq-name">Aroundly</span><span class="mq-label">Eigenes Projekt · Rami Elfdaly</span></span></a></li>
+        <li><a class="mq-card" href="https://fehlteil.de" target="_blank" rel="noopener" tabindex="-1"><span class="mq-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="9" height="9" fill="#161B22"/><rect x="13" y="2" width="9" height="9" fill="#161B22"/><rect x="2" y="13" width="9" height="9" fill="#161B22"/><rect x="13.8" y="13.8" width="7.4" height="7.4" fill="none" stroke="#C2410C" stroke-width="1.4" stroke-dasharray="2 1.5"/></svg></span><span class="mq-text"><span class="mq-name">Fehlteil</span><span class="mq-label">Eigenes Projekt · Rami Elfdaly</span></span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="inner foot-main">
+    <a class="brand" href="#top" aria-label="Rimo Studio, zum Seitenanfang"><span class="wm"><b>rim</b><i aria-hidden="true"></i><span class="sr">o</span> studio</span></a>
+    <p>Rimo Studio · Inhaber: Rami Elfdaly · Rangsdorf</p>
+    <a class="mail" href="mailto:rami@rimo-studio.de">rami@rimo-studio.de</a>
+    <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+    <nav aria-label="Weitere Projekte"><span>Projekte:</span><a href="https://getaroundly.de" target="_blank" rel="noopener">getaroundly.de</a><a href="https://fehlteil.de" target="_blank" rel="noopener">fehlteil.de</a></nav>
+  </div>
+</footer>
 </body>
 </html>
