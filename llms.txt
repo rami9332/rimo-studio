@@ -1,0 +1,22 @@
+# Rimo Studio
+
+> Rimo Studio ist das Ein-Personen-Studio von Rami Elfdaly in Rangsdorf bei Berlin (Brandenburg). Es baut Websites, Web-Tools wie Rechner und Terminbuchungen, Apps/MVPs und kleine KI-Helfer für Läden, Vereine und Gründer in Berlin und Brandenburg.
+
+## Fakten
+- Inhaber: Rami Elfdaly, Am Stadtweg 52, 15834 Rangsdorf, Deutschland
+- Kontakt: rami@rimo-studio.de, Telefon/WhatsApp +49 179 7918787
+- Richtpreise (Stand Dezember 2026, kein Angebot): Website-Start ab 400 €, Web-Tool / Rechner ab 800 €, App / MVP oder KI-Helfer Festpreis nach Gespräch, Schnelle Hilfe 50 € pro Stunde, Betreuung ab 25 € im Monat
+- Ablauf: kostenloses Erstgespräch, schriftlicher Festpreis (bei Reparaturen Schätzung), Entwurf, Online gehen
+- Referenzen: Aroundly (eigene iOS-App im App Store, https://getaroundly.de), Fehlteil (eigener Nischen-Shop, https://fehlteil.de), Goldwert-Rechner (Demo-Projekt, kein Kundenauftrag)
+- Sprachen der Website: Deutsch, Englisch, Spanisch, Französisch, Italienisch, Arabisch, Chinesisch
+
+## Seiten
+- [Startseite (Deutsch)](https://rimo-studio.de/)
+- [English](https://rimo-studio.de/en/)
+- [Español](https://rimo-studio.de/es/)
+- [Français](https://rimo-studio.de/fr/)
+- [Italiano](https://rimo-studio.de/it/)
+- [العربية](https://rimo-studio.de/ar/)
+- [中文](https://rimo-studio.de/zh/)
+- [Impressum](https://rimo-studio.de/impressum.html)
+- [Datenschutz](https://rimo-studio.de/datenschutz.html)

@@ -1,7 +1,7 @@
 /* Rimo Studio – style.css
    Petrol-Farbwelt, mobile-first, vollflächige Sektionen mit Wellen-Übergängen. */
 
-@font-face{font-family:Figtree;src:url(assets/fonts/figtree-latin.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:Figtree;src:url(/assets/fonts/figtree-latin.woff2) format("woff2");font-weight:300 900;font-display:swap}
 
 :root{
   --paper:#F6F5F0;
@@ -283,3 +283,30 @@ body.locked{overflow:hidden}
   .top{position:static}
   .sec{break-inside:avoid}
 }
+
+/* ---------- Sprachen ---------- */
+.lang-menu{position:relative;flex-shrink:0}
+.lang-menu summary{display:inline-flex;align-items:center;gap:.35rem;min-height:2.5rem;padding:0 .6rem;border-radius:999px;cursor:pointer;list-style:none;font-weight:700;font-size:.875rem}
+.lang-menu summary::-webkit-details-marker{display:none}
+.lang-menu summary:hover{background:rgba(15,23,42,.06)}
+.lang-menu svg{width:1.15rem;height:1.15rem;fill:none;stroke:currentColor;stroke-width:1.5}
+.langs-top{position:absolute;top:calc(100% + .4rem);inset-inline-end:0;z-index:50;min-width:10rem;padding:.4rem;border-radius:14px;background:#fff;border:1px solid var(--rule);box-shadow:0 14px 30px -12px rgba(15,23,42,.3)}
+.langs ul{display:flex;flex-wrap:wrap;gap:.25rem .9rem;margin:0;padding:0;list-style:none}
+.langs-top ul{flex-direction:column;gap:0}
+.langs-top a{display:block;padding:.55rem .75rem;border-radius:9px;text-decoration:none;font-weight:600}
+.langs-top a:hover{background:var(--paper)}
+.langs a[aria-current]{color:var(--petrol);font-weight:800}
+.langs-drawer a,.langs-foot a{text-decoration:none;padding:.3rem 0;display:inline-block}
+.langs-foot a{color:#fff}
+.langs-foot a[aria-current]{color:var(--petrol-light)}
+@media (max-width:420px){.lang-menu summary span{display:none}}
+/* Arabisch (rechts nach links) und Chinesisch */
+[dir=rtl] *{letter-spacing:0!important}
+[dir=rtl] .drawer-panel{animation-name:slide-in-rtl}
+@keyframes slide-in-rtl{from{transform:translateX(-100%)}to{transform:none}}
+[dir=rtl] .form select{background-position:left .95rem center}
+.device,.hero-mark,.case,.wm,#intro{direction:ltr}
+html[lang=ar]{--sans:"Geeza Pro","SF Arabic","Noto Sans Arabic","Segoe UI",Tahoma,Figtree,system-ui,sans-serif}
+html[lang=ar] .display{line-height:1.2}
+html[lang|=zh]{--sans:Figtree,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
+html[lang|=zh] .display{line-height:1.12;letter-spacing:0}

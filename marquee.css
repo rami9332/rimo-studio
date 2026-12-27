@@ -39,7 +39,7 @@
 .mq-logo svg{width:1.6rem;height:1.6rem}
 .mq-text{display:flex;flex-direction:column;line-height:1.25;white-space:nowrap}
 .mq-name{font-weight:800;font-size:1rem}
-.mq-label{font-size:.8125rem;color:var(--mq-soft,inherit);opacity:.95}
+.mq-label,.mq-desc{font-size:.72rem;line-height:1.3;color:var(--mq-soft,inherit);opacity:.9;font-weight:500}
 
 /* Rechts-nach-links-Seiten (z. B. Arabisch auf fehlteil.de): Band läuft gleich, Karten lesen RTL */
 [dir=rtl] .mq-card{direction:rtl}

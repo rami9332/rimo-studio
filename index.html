@@ -6,6 +6,14 @@
 <title>Rimo Studio Rangsdorf &amp; Berlin – Websites, Apps &amp; KI-Helfer von Rami Elfdaly</title>
 <meta name="description" content="Websites, Apps und kleine KI-Helfer für Läden, Vereine und Gründer in Rangsdorf, Berlin und Brandenburg. Fester Preis vor dem Start – von Rami Elfdaly.">
 <link rel="canonical" href="https://rimo-studio.de/">
+<link rel="alternate" hreflang="de" href="https://rimo-studio.de/">
+<link rel="alternate" hreflang="en" href="https://rimo-studio.de/en/">
+<link rel="alternate" hreflang="es" href="https://rimo-studio.de/es/">
+<link rel="alternate" hreflang="fr" href="https://rimo-studio.de/fr/">
+<link rel="alternate" hreflang="it" href="https://rimo-studio.de/it/">
+<link rel="alternate" hreflang="ar" href="https://rimo-studio.de/ar/">
+<link rel="alternate" hreflang="zh-Hans" href="https://rimo-studio.de/zh/">
+<link rel="alternate" hreflang="x-default" href="https://rimo-studio.de/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="Rami Elfdaly">
 <meta name="theme-color" content="#F6F5F0">
@@ -19,11 +27,11 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="apple-touch-icon" href="assets/brand/profilbild-rot.png">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="marquee.css">
+<link rel="apple-touch-icon" href="/assets/brand/profilbild-rot.png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/marquee.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -43,7 +51,8 @@
    "address": {"@type": "PostalAddress", "streetAddress": "Am Stadtweg 52", "postalCode": "15834", "addressLocality": "Rangsdorf", "addressRegion": "Brandenburg", "addressCountry": "DE"},
    "areaServed": [{"@type": "City", "name": "Berlin"}, {"@type": "State", "name": "Brandenburg"}],
    "knowsAbout": ["Webdesign", "Website-Erstellung", "App-Entwicklung", "Web-Tools und Rechner", "KI-Assistenten"],
-   "priceRange": "€€"
+   "priceRange": "€€",
+   "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Website-Start"}, "priceSpecification": {"@type": "PriceSpecification", "minPrice": 400, "priceCurrency": "EUR"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Web-Tool / Rechner"}, "priceSpecification": {"@type": "PriceSpecification", "minPrice": 800, "priceCurrency": "EUR"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "App / MVP oder KI-Helfer"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Schnelle Hilfe / Fix"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 50, "priceCurrency": "EUR", "unitCode": "HUR"}}]
   },
   {
    "@type": "Person",
@@ -67,7 +76,8 @@
  ]
 }
 </script>
-<script src="app.js"></script>
+<script type="application/json" id="ui-strings">{"hello":"Hallo Rami,","iam":"ich bin {name}.","request":"ich habe eine Anfrage.","topic":"Thema","subject":"Anfrage","nameMissing":"Bitte gib kurz deinen Namen an.","waOpen":"WhatsApp öffnet sich mit deiner Nachricht."}</script>
+<script src="/app.js"></script>
 </head>
 <body>
 <div id="intro" aria-hidden="true"><div class="w"><span class="r">r</span><span class="gl">im</span><span class="o"></span><span class="gl sp"></span><span class="s">s</span><span class="gr">tudio</span></div></div>
@@ -80,6 +90,7 @@
       <a href="#projekte">Projekte</a>
       <a href="#preise">Preise</a>
     </nav>
+    <details class="lang-menu"><summary aria-label="Sprache wählen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span>DE</span></summary><nav class="langs langs-top" aria-label="Sprache"><ul><li><a href="/" hreflang="de" lang="de" data-lang="de" aria-current="true">Deutsch</a></li><li><a href="/en/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">中文</a></li></ul></nav></details>
     <a class="pill pill-petrol pill-sm" href="#anfrage">Erstgespräch</a>
     <button class="menu-btn" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="drawer">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
@@ -101,6 +112,7 @@
       <a href="#anfrage">Anfrage</a>
     </nav>
     <a class="pill pill-petrol" href="#anfrage">Kostenloses Erstgespräch</a>
+    <nav class="langs langs-drawer" aria-label="Sprache"><ul><li><a href="/" hreflang="de" lang="de" data-lang="de" aria-current="true">Deutsch</a></li><li><a href="/en/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">中文</a></li></ul></nav>
   </div>
 </div>
 
@@ -139,7 +151,7 @@
 <section class="sec s-paper chapter" id="projekte" style="--next:#0F172A" aria-labelledby="k1">
   <div class="inner split">
     <figure class="motif device">
-      <div class="phone"><img src="assets/aroundly-radar.jpg" width="600" height="1235" alt="Startbildschirm der App Aroundly: „Sieh, wer gerade offen ist“ mit Radar-Symbol" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="/assets/aroundly-radar.jpg" width="600" height="1235" alt="Startbildschirm der App Aroundly: „Sieh, wer gerade offen ist“ mit Radar-Symbol" loading="lazy" decoding="async"></div>
       <figcaption class="cap">Aroundly · iOS-App</figcaption>
     </figure>
     <div class="copy">
@@ -156,7 +168,7 @@
 <section class="sec s-night chapter flip" style="--next:#0F766E" aria-labelledby="k2">
   <div class="inner split">
     <figure class="motif device">
-      <div class="phone"><img src="assets/aroundly-einladen.jpg" width="600" height="1235" alt="Aroundly-Bildschirm „So wird dein Netzwerk lebendig“ mit drei Schritten und dem Button „Freunde einladen“" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="/assets/aroundly-einladen.jpg" width="600" height="1235" alt="Aroundly-Bildschirm „So wird dein Netzwerk lebendig“ mit drei Schritten und dem Button „Freunde einladen“" loading="lazy" decoding="async"></div>
       <figcaption class="cap">Freunde einladen · Aroundly</figcaption>
     </figure>
     <div class="copy">
@@ -177,7 +189,7 @@
 <section class="sec s-petrol chapter" style="--next:#EAECEF" aria-labelledby="k3">
   <div class="inner split">
     <figure class="motif device">
-      <div class="phone"><img src="assets/goldrechner.jpg" width="600" height="1235" alt="Goldwert-Rechner auf dem Handy: 12,5 Gramm 14 Karat ergeben einen geschätzten Ankaufspreis von 790 Euro, darunter der Button „Termin für die Bewertung buchen“" loading="lazy" decoding="async"></div>
+      <div class="phone"><img src="/assets/goldrechner.jpg" width="600" height="1235" alt="Goldwert-Rechner auf dem Handy: 12,5 Gramm 14 Karat ergeben einen geschätzten Ankaufspreis von 790 Euro, darunter der Button „Termin für die Bewertung buchen“" loading="lazy" decoding="async"></div>
       <figcaption class="cap">Goldwert-Rechner · Demo</figcaption>
     </figure>
     <div class="copy">
@@ -325,7 +337,7 @@
 <section class="sec s-stone" id="ueber-mich" style="--next:#0F172A" aria-labelledby="h-about">
   <div class="inner">
     <div class="about">
-      <figure class="me"><img src="assets/rami.jpg" width="511" height="640" alt="Rami Elfdaly, Inhaber von Rimo Studio, im braunen Sakko bei einem Gründer-Event" loading="lazy" decoding="async"></figure>
+      <figure class="me"><img src="/assets/rami.jpg" width="511" height="640" alt="Rami Elfdaly, Inhaber von Rimo Studio, im braunen Sakko" loading="lazy" decoding="async"></figure>
       <div>
         <p class="eyebrow">Über mich</p>
         <h2 class="display" id="h-about">Hallo, ich bin Rami.</h2>
@@ -343,12 +355,12 @@
         <input id="f-name" name="name" autocomplete="name" required aria-required="true" aria-describedby="msg">
         <label for="f-type">Worum geht es?</label>
         <select id="f-type" name="type">
-          <option>Neue Website</option>
-          <option>Etwas funktioniert nicht</option>
-          <option>Web-Tool / Rechner</option>
-          <option>App oder MVP</option>
-          <option>KI-Helfer</option>
-          <option>Etwas anderes</option>
+          <option value="Neue Website">Neue Website</option>
+          <option value="Etwas funktioniert nicht">Etwas funktioniert nicht</option>
+          <option value="Web-Tool / Rechner">Web-Tool / Rechner</option>
+          <option value="App oder MVP">App oder MVP</option>
+          <option value="KI-Helfer">KI-Helfer</option>
+          <option value="Etwas anderes">Etwas anderes</option>
         </select>
         <label for="f-text">Kurze Beschreibung</label>
         <textarea id="f-text" name="text" rows="4" placeholder="Zum Beispiel: Ich habe ein Café in Zossen und brauche eine Seite mit Speisekarte und Öffnungszeiten."></textarea>
@@ -356,7 +368,7 @@
         <a class="mail-link" id="mail-link" href="mailto:rami@rimo-studio.de">Lieber per E-Mail an rami@rimo-studio.de</a>
         <a class="mail-link tel-link" href="tel:+491797918787">Oder anrufen: 0179 7918787</a>
         <p id="msg" class="msg" role="status" aria-live="polite"></p>
-        <p class="fine">Das Formular speichert nichts. Es öffnet WhatsApp oder dein E-Mail-Programm mit einer fertigen Nachricht. Mehr dazu im <a href="datenschutz.html">Datenschutz</a>.</p>
+        <p class="fine">Das Formular speichert nichts. Es öffnet WhatsApp oder dein E-Mail-Programm mit einer fertigen Nachricht. Mehr dazu im <a href="/datenschutz.html">Datenschutz</a>.</p>
       </form>
     </div>
   </div>
@@ -366,17 +378,19 @@
 
 <footer class="foot">
   <div class="inner mq-wrap" role="region" aria-labelledby="mq-title">
-    <p class="mq-title" id="mq-title">Kooperationspartner</p>
+    <p class="mq-title" id="mq-title" data-i18n="mq.title">Kooperationspartner</p>
     <div class="mq">
       <ul class="mq-group">
-        <li><a class="mq-card" href="https://reaktor-wildau.de" target="_blank" rel="noopener"><span class="mq-logo"><img src="assets/partners/reaktor-wildau.jpg" width="745" height="360" alt="Logo von Reaktor.Wildau" decoding="async"></span><span class="mq-text"><span class="mq-name">Reaktor.Wildau</span></span></a></li>
-        <li><a class="mq-card" href="https://vanecourt.network" target="_blank" rel="noopener"><span class="mq-logo"><img src="assets/partners/vanecourt.png" width="466" height="102" alt="Logo von Vanecourt" decoding="async"></span><span class="mq-text"><span class="mq-name">Vanecourt</span></span></a></li>
-        <li><a class="mq-card" href="https://zovay-app.com/de/" target="_blank" rel="noopener"><span class="mq-logo fill"><img src="assets/partners/zovay.png" width="96" height="96" alt="App-Symbol von Zovay" decoding="async"></span><span class="mq-text"><span class="mq-name">Zovay</span></span></a></li>
+        <li><a class="mq-card" href="https://reaktor-wildau.de" target="_blank" rel="noopener"><span class="mq-logo"><img src="/assets/partners/reaktor-wildau.jpg" width="745" height="360" alt="Logo von Reaktor.Wildau" data-i18n-attr="alt:mq.altReaktor" decoding="async"></span><span class="mq-text"><span class="mq-name">Reaktor.Wildau</span><span class="mq-desc" data-i18n="mq.dReaktor">Startup-Zentrum der TH Wildau</span></span></a></li>
+        <li><a class="mq-card" href="https://vanecourt.network" target="_blank" rel="noopener"><span class="mq-logo"><img src="/assets/partners/vanecourt.png" width="466" height="102" alt="Logo von Vanecourt" data-i18n-attr="alt:mq.altVanecourt" decoding="async"></span><span class="mq-text"><span class="mq-name">Vanecourt</span><span class="mq-desc" data-i18n="mq.dVanecourt">Netzwerk für Gründer:innen</span></span></a></li>
+        <li><a class="mq-card" href="https://zovay-app.com/de/" target="_blank" rel="noopener"><span class="mq-logo fill"><img src="/assets/partners/zovay.png" width="96" height="96" alt="App-Symbol von Zovay" data-i18n-attr="alt:mq.altZovay" decoding="async"></span><span class="mq-text"><span class="mq-name">Zovay</span><span class="mq-desc" data-i18n="mq.dZovay">App für Begegnungen auf Reisen</span></span></a></li>
+        <li><a class="mq-card" href="https://fehlteil.de" target="_blank" rel="noopener"><span class="mq-logo"><svg viewBox="0 0 24 24" role="img" aria-label="Logo von Fehlteil" data-i18n-attr="aria-label:mq.altFehlteil"><rect x="2" y="2" width="9" height="9" fill="#161B22"/><rect x="13" y="2" width="9" height="9" fill="#161B22"/><rect x="2" y="13" width="9" height="9" fill="#161B22"/><rect x="13.8" y="13.8" width="7.4" height="7.4" fill="none" stroke="#C2410C" stroke-width="1.4" stroke-dasharray="2 1.5"/></svg></span><span class="mq-text"><span class="mq-name">Fehlteil</span><span class="mq-desc" data-i18n="mq.dFehlteil">Möbel-Ersatzteile nach Foto</span></span></a></li>
       </ul>
       <ul class="mq-group" aria-hidden="true">
-        <li><a class="mq-card" href="https://reaktor-wildau.de" target="_blank" rel="noopener" tabindex="-1"><span class="mq-logo"><img src="assets/partners/reaktor-wildau.jpg" width="745" height="360" alt="" decoding="async"></span><span class="mq-text"><span class="mq-name">Reaktor.Wildau</span></span></a></li>
-        <li><a class="mq-card" href="https://vanecourt.network" target="_blank" rel="noopener" tabindex="-1"><span class="mq-logo"><img src="assets/partners/vanecourt.png" width="466" height="102" alt="" decoding="async"></span><span class="mq-text"><span class="mq-name">Vanecourt</span></span></a></li>
-        <li><a class="mq-card" href="https://zovay-app.com/de/" target="_blank" rel="noopener" tabindex="-1"><span class="mq-logo fill"><img src="assets/partners/zovay.png" width="96" height="96" alt="" decoding="async"></span><span class="mq-text"><span class="mq-name">Zovay</span></span></a></li>
+        <li><a class="mq-card" href="https://reaktor-wildau.de" target="_blank" rel="noopener" tabindex="-1"><span class="mq-logo"><img src="/assets/partners/reaktor-wildau.jpg" width="745" height="360" alt="" decoding="async"></span><span class="mq-text"><span class="mq-name">Reaktor.Wildau</span><span class="mq-desc" data-i18n="mq.dReaktor">Startup-Zentrum der TH Wildau</span></span></a></li>
+        <li><a class="mq-card" href="https://vanecourt.network" target="_blank" rel="noopener" tabindex="-1"><span class="mq-logo"><img src="/assets/partners/vanecourt.png" width="466" height="102" alt="" decoding="async"></span><span class="mq-text"><span class="mq-name">Vanecourt</span><span class="mq-desc" data-i18n="mq.dVanecourt">Netzwerk für Gründer:innen</span></span></a></li>
+        <li><a class="mq-card" href="https://zovay-app.com/de/" target="_blank" rel="noopener" tabindex="-1"><span class="mq-logo fill"><img src="/assets/partners/zovay.png" width="96" height="96" alt="" decoding="async"></span><span class="mq-text"><span class="mq-name">Zovay</span><span class="mq-desc" data-i18n="mq.dZovay">App für Begegnungen auf Reisen</span></span></a></li>
+        <li><a class="mq-card" href="https://fehlteil.de" target="_blank" rel="noopener" tabindex="-1"><span class="mq-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="9" height="9" fill="#161B22"/><rect x="13" y="2" width="9" height="9" fill="#161B22"/><rect x="2" y="13" width="9" height="9" fill="#161B22"/><rect x="13.8" y="13.8" width="7.4" height="7.4" fill="none" stroke="#C2410C" stroke-width="1.4" stroke-dasharray="2 1.5"/></svg></span><span class="mq-text"><span class="mq-name">Fehlteil</span><span class="mq-desc" data-i18n="mq.dFehlteil">Möbel-Ersatzteile nach Foto</span></span></a></li>
       </ul>
     </div>
   </div>
@@ -384,7 +398,8 @@
     <a class="brand" href="#top" aria-label="Rimo Studio, zum Seitenanfang"><span class="wm"><b>rim</b><i aria-hidden="true"></i><span class="sr">o</span> studio</span></a>
     <p>Rimo Studio · Inhaber: Rami Elfdaly · Rangsdorf</p>
     <a class="mail" href="mailto:rami@rimo-studio.de">rami@rimo-studio.de</a>
-    <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+    <nav aria-label="Rechtliches"><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></nav>
+    <nav class="langs langs-foot" aria-label="Sprache"><ul><li><a href="/" hreflang="de" lang="de" data-lang="de" aria-current="true">Deutsch</a></li><li><a href="/en/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li><li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">中文</a></li></ul></nav>
     <nav aria-label="Weitere Projekte"><span>Projekte:</span><a href="https://getaroundly.de" target="_blank" rel="noopener">getaroundly.de</a><a href="https://fehlteil.de" target="_blank" rel="noopener">fehlteil.de</a></nav>
   </div>
 </footer>
